@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-17T17:25:16 IST" name="Suite" finished-at="2026-07-17T17:25:51 IST" duration-ms="35345">
+  <suite started-at="2026-07-17T18:45:01 IST" name="Default suite" finished-at="2026-07-17T18:45:09 IST" duration-ms="7422">
     <groups>
     </groups>
-    <test started-at="2026-07-17T17:25:16 IST" name="Test" finished-at="2026-07-17T17:25:51 IST" duration-ms="35345">
+    <test started-at="2026-07-17T18:45:01 IST" name="Default test" finished-at="2026-07-17T18:45:09 IST" duration-ms="7422">
       <class name="BesicTestNG.TestNGTestOne">
-        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:BesicTestNG.TestNGTestOne@bcec361]" started-at="2026-07-17T17:25:16 IST" name="beforeMethod" finished-at="2026-07-17T17:25:16 IST" duration-ms="16" status="PASS">
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:BesicTestNG.TestNGTestOne@bcec361]" started-at="2026-07-17T18:45:02 IST" name="beforeMethod" finished-at="2026-07-17T18:45:02 IST" duration-ms="11" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="f()[pri:0, instance:BesicTestNG.TestNGTestOne@bcec361]" started-at="2026-07-17T17:25:16 IST" name="f" finished-at="2026-07-17T17:25:51 IST" duration-ms="35217" status="PASS">
+        <test-method signature="f()[pri:0, instance:BesicTestNG.TestNGTestOne@bcec361]" started-at="2026-07-17T18:45:02 IST" name="f" finished-at="2026-07-17T18:45:09 IST" duration-ms="7282" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- f -->
-        <test-method is-config="true" signature="afterMethod()[pri:0, instance:BesicTestNG.TestNGTestOne@bcec361]" started-at="2026-07-17T17:25:51 IST" name="afterMethod" finished-at="2026-07-17T17:25:51 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:BesicTestNG.TestNGTestOne@bcec361]" started-at="2026-07-17T18:45:09 IST" name="afterMethod" finished-at="2026-07-17T18:45:09 IST" duration-ms="4" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterMethod -->
       </class> <!-- BesicTestNG.TestNGTestOne -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

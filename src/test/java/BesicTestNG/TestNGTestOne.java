@@ -2,6 +2,7 @@ package BesicTestNG;
 import org.testng.annotations.Test;
 import org.testng.annotations.BeforeMethod;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.testng.Assert;
@@ -24,7 +25,8 @@ public class TestNGTestOne
 		  
 		  
 	  	//Setting the driver to chrome driver
-	  	  driver = new ChromeDriver();
+	  	//  driver = new ChromeDriver();
+		  driver = new FirefoxDriver();
 	  	  String url = "https://www.google.com";
 	  	  driver.get(url); 
 	  	  //Capturing the title and validating if expected is equal to actual
